@@ -1,0 +1,10 @@
+{
+  "name": "Materi Pembelajaran H5P",
+  "short_name": "Materi H5P",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1769aa",
+  "lang": "id"
+}
